@@ -1,0 +1,181 @@
+body{
+margin:0;
+font-family:Segoe UI,sans-serif;
+background:linear-gradient(135deg,#fafafa,#fafafa,#f9f9f9);
+color:rgb(0, 0, 0);
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:rgb(255, 255, 255);
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:60px;
+background:linear-gradient(135deg,#0f766e,#0f766e);
+}
+
+/* DROPDOWN */
+.solver-box{
+display:flex;
+justify-content:center;
+margin:40px;
+}
+
+select{
+padding:15px;
+width:420px;
+border-radius:12px;
+font-size:16px;
+border:none;
+}
+
+/* RESULT */
+.result{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.solution-card,
+.diet-card{
+padding:30px;
+border-radius:18px;
+width:320px;
+text-align:center;
+box-shadow:0 10px 30px rgba(255, 255, 255, 0.5);
+transition:.4s;
+}
+
+.solution-card{
+background:linear-gradient(135deg,#ff5c5c,#fe5c5c);
+}
+
+.diet-card{
+background:linear-gradient(135deg,#ff5c5c,#ff5c5c);
+}
+
+.solution-card:hover,
+.diet-card:hover{
+transform:translateY(-10px);
+}
+
+/* CHART */
+.chart-section{
+text-align:center;
+margin:50px;
+background:#f9f9f9;
+}
+
+/* SATISFACTION */
+.satisfaction{
+text-align:center;
+margin:40px;
+}
+
+.satisfaction input{
+width:300px;
+}
+
+/* TABLE */
+.food-table{
+text-align:center;
+padding:40px;
+background:#fdfdfd;
+}
+
+table{
+margin:auto;
+width:60%;
+border-collapse:collapse;
+background:#fdfdfd;
+}
+
+th,td{
+padding:12px;
+border:1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ABOUT DIET */
+.about-diet{
+text-align:center;
+padding:60px;
+background:#bebebe;
+}
+
+.diet-info{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.diet-card2{
+background:linear-gradient(135deg,#0f766e,#0f766e);
+padding:20px;
+border-radius:15px;
+width:250px;
+font-weight:bold;
+}
+
+/* REVIEWS */
+.reviews{
+padding:60px;
+text-align:center;
+}
+
+.review-container{
+display:flex;
+gap:25px;
+overflow-x:auto;
+padding:20px;
+}
+
+.review{
+min-width:250px;
+background:rgba(0, 0, 0, 0.05);
+padding:20px;
+border-radius:12px;
+}
+
+/* FOOTER */
+.footer{
+text-align:center;
+padding:20px;
+background:black;
+margin-top:40px;
+}
+/* NAV LINKS */
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:rgb(0, 0, 0);
+font-weight:bold;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#027f64;
+}
+
+/* SIMPLE PAGE */
+.page{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
